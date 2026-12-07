@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.tools/
+firmware/.pio/
+godot-visualization/.godot/
+config/local.json
+*.log
+node_modules/
+firmware/include/secrets.h

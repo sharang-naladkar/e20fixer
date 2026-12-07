@@ -1,0 +1,1 @@
+{"name":"e20-drive-workstation","private":true,"version":"1.0.0","type":"module","scripts":{"build":"node scripts/build.mjs","test":"node --test tests/controller.test.mjs"},"dependencies":{"three":"0.180.0"}}
